@@ -1,0 +1,25 @@
+{
+  "name": "rekap-app",
+  "version": "1.0.0",
+  "description": "Headless Telegram ChatOps bot for monthly fish sales and production Excel recap",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js",
+    "sample:excel": "node scripts/generateSampleExcel.js",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio",
+    "db:seed": "node src/db/seed.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "drizzle-orm": "^0.41.0",
+    "exceljs": "^4.4.0",
+    "grammy": "^1.34.0",
+    "mysql2": "^3.11.5"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.30.6"
+  }
+}
